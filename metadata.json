@@ -1,0 +1,6 @@
+{
+  "name": "CircuitLens AI",
+  "description": "Interactive camera-powered circuit and component diagnostic studio for B.Tech electrical and electronics engineering labs.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

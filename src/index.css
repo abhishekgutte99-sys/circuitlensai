@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-bench-bg: #080b10;
+  --color-bench-surface: #0e131b;
+  --color-bench-elevated: #141b26;
+  --color-bench-border: #1e2938;
+  --color-bench-border-strong: #2c3b52;
+  --color-bench-ink: #e8eef6;
+  --color-bench-muted: #8ea0b8;
+  --color-bench-dim: #60728b;
+  --color-bench-cyan: #06b6d4;
+  --color-bench-cyan-soft: #0e3a46;
+  --color-bench-amber: #f59e0b;
+  --color-bench-rose: #f43f5e;
+  --color-bench-emerald: #10b981;
+}
+
+:root {
+  color-scheme: dark;
+  background-color: var(--color-bench-bg);
+  color: var(--color-bench-ink);
+  font-family: var(--font-sans);
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  background-color: var(--color-bench-bg);
+  color: var(--color-bench-ink);
+  overflow-x: hidden;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  letter-spacing: 0.005em;
+}
+
+/* Subtle engineering grid background for the image viewport */
+.bench-reticle-bg {
+  background-color: #06090d;
+  background-image:
+    linear-gradient(to right, rgba(30, 41, 56, 0.32) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 41, 56, 0.32) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Custom quiet dark scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #222e40;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #33435c;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
